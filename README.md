@@ -32,4 +32,4 @@ An automated watering system designed for personal gardens, built to turn "black
 
 ### 📫 Let's Chat\!
 Whether you want to talk about project-related stuff or embedded systems in general, feel free to reach out!
-  * **Email:** liliapaereli@gmail.com
+  * **Email:** liliacrivoi@gmail.com
